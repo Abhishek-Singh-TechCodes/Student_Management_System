@@ -1,6 +1,6 @@
 # 🎓 Student Management System
 
-A simple Java-based School Management System developed to manage student records efficiently. This project demonstrates the use of Object-Oriented Programming (OOP) concepts and provides a console-based interface for performing basic student management operations.
+A simple Java-based Student Management System developed to manage student records efficiently. This project demonstrates the use of Object-Oriented Programming (OOP) concepts and provides a console-based interface for performing basic student management operations.
 
 ## ✨ Features
 
