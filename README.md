@@ -1,82 +1,18 @@
-# 🎓 Student Management System
+# Student Management System (Java, JDBC, MySQL)
 
-A simple Java-based Student Management System developed to manage student records efficiently. This project demonstrates the use of Object-Oriented Programming (OOP) concepts and provides a console-based interface for performing basic student management operations.
+Simple Java Swing desktop application using JDBC and MySQL to manage student profiles, attendance, and academic marks.
 
-## ✨ Features
+## Project Files
+- `database/schema.sql` - MySQL tables (`students`, `attendance`, `marks`) and sample data
+- `src/sms/DBConnection.java` - Reads `db.properties` and opens a JDBC connection
+- `src/sms/Student.java` - Student model class
+- `src/sms/StudentDAO.java` - JDBC CRUD queries for students, attendance, and marks
+- `src/sms/Main.java` - Swing tabbed UI and application entry point
 
-- ➕ Add Student
-- 📋 View All Students
-- 🔍 Search Student by ID
-- ✏️ Update Student Details
-- ❌ Delete Student Record
-- 🚪 Exit Application
-
-## 🛠️ Technologies Used
-
-- Java
-- Eclipse IDE
-- Object-Oriented Programming (OOP)
-
-## 📂 Project Structure
-
-```
-SchoolManagementSystem/
-│── src/
-│   ├── Student.java
-│   ├── SchoolManagementSystem.java
-│   └── Main.java
-│── README.md
-```
-
-## 🚀 How to Run
-
-1. Clone the repository:
+## Setup & Run
+1. Load the schema into MySQL:
    ```bash
-   git clone https://github.com/Abhishek-Singh-TechCodes/Student_Management_System.git
+   /usr/local/mysql/bin/mysql -u root -p < database/schema.sql
    ```
-
-2. Open the project in Eclipse.
-
-3. Run the `Main.java` file.
-
-4. Use the menu to manage student records.
-
-## 📖 Concepts Covered
-
-- Classes & Objects
-- Encapsulation
-- Constructors
-- ArrayList
-- Loops & Conditional Statements
-- Methods
-- Exception Handling (if implemented)
-
-## 📸 Sample Output
-
-```text
-===== School Management System =====
-1. Add Student
-2. View Students
-3. Search Student
-4. Update Student
-5. Delete Student
-6. Exit
-Enter your choice:
-```
-
-## 🎯 Future Improvements
-
-- JDBC & MySQL Database Integration
-- Login Authentication
-- GUI using Java Swing or JavaFX
-- Attendance Management
-- Marks & Result Management
-- Fee Management
-
-## 👨‍💻 Author
-
-**Abhishek Singh**
-
----
-
-⭐ If you found this project useful, consider giving it a star on GitHub!
+2. Copy `db.properties.example` to `db.properties` and add your MySQL password.
+3. In Eclipse, right-click `src/sms/Main.java` -> **Run As -> Java Application**.
